@@ -260,6 +260,7 @@
 | ------- |
 | [0078-subsets](https://github.com/Anchal-jpg/LeetCode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Anchal-jpg/LeetCode/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/Anchal-jpg/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Anchal-jpg/LeetCode/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/Anchal-jpg/LeetCode/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/Anchal-jpg/LeetCode/tree/master/0461-hamming-distance) |
@@ -322,6 +323,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/Anchal-jpg/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Anchal-jpg/LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 ## Newton's Method
 |  |
