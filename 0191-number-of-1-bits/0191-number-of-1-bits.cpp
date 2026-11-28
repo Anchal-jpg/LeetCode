@@ -11,5 +11,9 @@ public:
             }
         }
         return count;
+        // for(int i=0;i<=n;i++){
+        //     n=n^(1<<i);
+        // }
+        // return n;
     }
 };
