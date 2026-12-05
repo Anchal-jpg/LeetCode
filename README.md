@@ -105,6 +105,7 @@
 | [0238-product-of-array-except-self](https://github.com/Anchal-jpg/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/Anchal-jpg/LeetCode/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/Anchal-jpg/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0502-ipo](https://github.com/Anchal-jpg/LeetCode/tree/master/0502-ipo) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Anchal-jpg/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/Anchal-jpg/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Anchal-jpg/LeetCode/tree/master/0643-maximum-average-subarray-i) |
@@ -221,6 +222,7 @@
 | [0164-maximum-gap](https://github.com/Anchal-jpg/LeetCode/tree/master/0164-maximum-gap) |
 | [0229-majority-element-ii](https://github.com/Anchal-jpg/LeetCode/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Anchal-jpg/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0502-ipo](https://github.com/Anchal-jpg/LeetCode/tree/master/0502-ipo) |
 | [0594-longest-harmonious-subsequence](https://github.com/Anchal-jpg/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 ## String Matching
 |  |
@@ -328,6 +330,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Anchal-jpg/LeetCode/tree/master/0011-container-with-most-water) |
+| [0502-ipo](https://github.com/Anchal-jpg/LeetCode/tree/master/0502-ipo) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -342,6 +345,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Anchal-jpg/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0502-ipo](https://github.com/Anchal-jpg/LeetCode/tree/master/0502-ipo) |
 ## Quickselect
 |  |
 | ------- |
