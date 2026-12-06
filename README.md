@@ -118,6 +118,7 @@
 | [0832-flipping-an-image](https://github.com/Anchal-jpg/LeetCode/tree/master/0832-flipping-an-image) |
 | [0904-fruit-into-baskets](https://github.com/Anchal-jpg/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Anchal-jpg/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
+| [1046-last-stone-weight](https://github.com/Anchal-jpg/LeetCode/tree/master/1046-last-stone-weight) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Anchal-jpg/LeetCode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Anchal-jpg/LeetCode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Anchal-jpg/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -348,6 +349,7 @@
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Anchal-jpg/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0502-ipo](https://github.com/Anchal-jpg/LeetCode/tree/master/0502-ipo) |
+| [1046-last-stone-weight](https://github.com/Anchal-jpg/LeetCode/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
